@@ -74,10 +74,23 @@ jobs:
           fi
 
           git commit -m "Auto-update: news data $(date -u +'%Y-%m-%d %H:%M UTC')"
-          if ! git pull --rebase origin main; then
-            git rebase --abort || true
-          fi
-          git push
+
+          # Pushes may race with another run: rebase onto latest main, union-merging
+          # append-only data (see .gitattributes) and preferring our newer state JSON.
+          git fetch origin main
+          for attempt in 1 2 3; do
+            if git rebase -X theirs origin/main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+            fi
+            sleep 5
+            git fetch origin main
+          done
+          echo "::warning::Could not push data commit after 3 attempts"
+          exit 1
 
       - name: Schedule next run (~5 min)
         if: ${{ always() && env.PAT_TOKEN != '' }}

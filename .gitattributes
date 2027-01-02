@@ -1,0 +1,3 @@
+# Append-only data files: union merge combines both sides' lines instead of conflicting
+data/*.jsonl merge=union
+state/seen_urls.txt merge=union
