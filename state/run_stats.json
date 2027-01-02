@@ -1,0 +1,73 @@
+{
+  "categories": {
+    "education": {
+      "candidates": 514,
+      "deferred_to_next_run": 414,
+      "feeds_failed": 0,
+      "feeds_ok": 36,
+      "feeds_skipped_disabled": 0,
+      "feeds_total": 36,
+      "saved": 99,
+      "shards": [
+        "education.jsonl"
+      ],
+      "upload_failed": []
+    },
+    "entertainment": {
+      "candidates": 1164,
+      "deferred_to_next_run": 1064,
+      "feeds_failed": 2,
+      "feeds_ok": 69,
+      "feeds_skipped_disabled": 0,
+      "feeds_total": 71,
+      "saved": 98,
+      "shards": [
+        "entertainment.jsonl"
+      ],
+      "upload_failed": []
+    },
+    "finance": {
+      "candidates": 1006,
+      "deferred_to_next_run": 906,
+      "feeds_failed": 3,
+      "feeds_ok": 52,
+      "feeds_skipped_disabled": 0,
+      "feeds_total": 55,
+      "saved": 84,
+      "shards": [
+        "finance.jsonl"
+      ],
+      "upload_failed": []
+    },
+    "politics": {
+      "candidates": 1436,
+      "deferred_to_next_run": 1336,
+      "feeds_failed": 1,
+      "feeds_ok": 68,
+      "feeds_skipped_disabled": 0,
+      "feeds_total": 69,
+      "saved": 97,
+      "shards": [
+        "politics.jsonl"
+      ],
+      "upload_failed": []
+    },
+    "tech": {
+      "candidates": 808,
+      "deferred_to_next_run": 708,
+      "feeds_failed": 4,
+      "feeds_ok": 46,
+      "feeds_skipped_disabled": 0,
+      "feeds_total": 50,
+      "saved": 97,
+      "shards": [
+        "tech.jsonl"
+      ],
+      "upload_failed": []
+    }
+  },
+  "duration_seconds": 165.7,
+  "finished_at": "2027-01-02T13:51:41+00:00",
+  "seen_urls_total": 92106,
+  "started_at": "2027-01-02T13:48:55+00:00"
+}
