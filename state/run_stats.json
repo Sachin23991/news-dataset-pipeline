@@ -1,59 +1,59 @@
 {
   "categories": {
     "education": {
-      "candidates": 13,
+      "candidates": 10,
       "deferred_to_next_run": 0,
       "feeds_failed": 0,
       "feeds_ok": 36,
       "feeds_skipped_disabled": 0,
       "feeds_total": 36,
-      "saved": 7,
+      "saved": 4,
       "shards": [
         "education.jsonl"
       ],
       "upload_failed": []
     },
     "entertainment": {
-      "candidates": 51,
+      "candidates": 67,
       "deferred_to_next_run": 0,
       "feeds_failed": 0,
       "feeds_ok": 71,
       "feeds_skipped_disabled": 0,
       "feeds_total": 71,
-      "saved": 7,
+      "saved": 23,
       "shards": [
         "entertainment.jsonl"
       ],
       "upload_failed": []
     },
     "finance": {
-      "candidates": 153,
-      "deferred_to_next_run": 53,
+      "candidates": 156,
+      "deferred_to_next_run": 56,
       "feeds_failed": 0,
       "feeds_ok": 52,
       "feeds_skipped_disabled": 3,
       "feeds_total": 55,
-      "saved": 4,
+      "saved": 8,
       "shards": [
         "finance.jsonl"
       ],
       "upload_failed": []
     },
     "politics": {
-      "candidates": 171,
-      "deferred_to_next_run": 71,
-      "feeds_failed": 1,
-      "feeds_ok": 65,
+      "candidates": 137,
+      "deferred_to_next_run": 37,
+      "feeds_failed": 0,
+      "feeds_ok": 66,
       "feeds_skipped_disabled": 3,
       "feeds_total": 69,
-      "saved": 59,
+      "saved": 43,
       "shards": [
         "politics.jsonl"
       ],
       "upload_failed": []
     },
     "tech": {
-      "candidates": 42,
+      "candidates": 41,
       "deferred_to_next_run": 0,
       "feeds_failed": 0,
       "feeds_ok": 50,
@@ -66,8 +66,8 @@
       "upload_failed": []
     }
   },
-  "duration_seconds": 97.0,
-  "finished_at": "2027-01-02T16:46:51+00:00",
-  "seen_urls_total": 96647,
-  "started_at": "2027-01-02T16:45:13+00:00"
+  "duration_seconds": 112.4,
+  "finished_at": "2027-01-02T17:02:14+00:00",
+  "seen_urls_total": 96742,
+  "started_at": "2027-01-02T17:00:22+00:00"
 }
