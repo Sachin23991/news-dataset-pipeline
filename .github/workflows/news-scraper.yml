@@ -2,7 +2,7 @@ name: News Dataset Pipeline
 
 on:
   schedule:
-    - cron: '*/5 * * * *'   # best-effort; for reliable 5-min runs use the external trigger (docs/EXTERNAL_CRON.md)
+    - cron: '*/15 * * * *'   # best-effort; PAT_TOKEN self-chaining ensures the ~15-min cadence (docs/EXTERNAL_CRON.md)
   workflow_dispatch:
     inputs:
       category:
@@ -92,13 +92,13 @@ jobs:
           echo "::warning::Could not push data commit after 3 attempts"
           exit 1
 
-      - name: Schedule next run (~5 min)
+      - name: Schedule next run (~15 min)
         if: ${{ always() && env.PAT_TOKEN != '' }}
         run: |
           ELAPSED=$(( $(date +%s) - RUN_START ))
-          SLEEP_FOR=$((300 - ELAPSED))
+          SLEEP_FOR=$((900 - ELAPSED))
           if [ "$SLEEP_FOR" -gt 0 ]; then
-            echo "Waiting ${SLEEP_FOR}s to keep the 5-minute cadence..."
+            echo "Waiting ${SLEEP_FOR}s to keep the 15-minute cadence..."
             sleep "$SLEEP_FOR"
           fi
           HTTP_CODE=$(curl -sS -o /tmp/dispatch.out -w "%{http_code}" -X POST             -H "Authorization: Bearer $PAT_TOKEN"             -H "Accept: application/vnd.github+json"             -H "Content-Type: application/json"             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/news-scraper.yml/dispatches"             -d '{"ref":"main"}')
@@ -111,4 +111,4 @@ jobs:
       - name: PAT_TOKEN not configured
         if: env.PAT_TOKEN == ''
         run: |
-          echo "::warning::PAT_TOKEN secret is not set. Automatic 5-minute chaining is disabled; add a fine-grained PAT with Actions: read and write as PAT_TOKEN. See docs/EXTERNAL_CRON.md."
+          echo "::warning::PAT_TOKEN secret is not set. Automatic 15-minute chaining is disabled; add a fine-grained PAT with Actions: read and write as PAT_TOKEN. See docs/EXTERNAL_CRON.md."

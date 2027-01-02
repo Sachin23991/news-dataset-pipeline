@@ -1,12 +1,12 @@
 # Reliable 5-minute runs (external trigger)
 
-GitHub throttles frequent `schedule` triggers on public repos (observed gaps of several hours even with `*/15`). The workflows keep `cron: '*/5 * * * *'` as a best-effort fallback, but to get **a completed run every 5 minutes** you need an external trigger that calls GitHub's `workflow_dispatch` API.
+GitHub throttles frequent `schedule` triggers on public repos (observed gaps of several hours even with `*/15`). The workflows keep `cron: '*/15 * * * *'` as a best-effort fallback, but to get **a completed run every 15 minutes** you need an external trigger that calls GitHub's `workflow_dispatch` API.
 
 Both workflows are designed for this: each run is a single short job (~30–90 seconds) that completes and shows green, and the concurrency group prevents overlapping runs.
 
-# Self-chaining every ~5 minutes (easiest — no external service)
+# Self-chaining every ~15 minutes (easiest — no external service)
 
-Both workflows can schedule their own next run ~5 minutes later using a **fine-grained GitHub PAT** stored as a repository secret named `PAT_TOKEN`:
+Both workflows can schedule their own next run ~15 minutes later using a **fine-grained GitHub PAT** stored as a repository secret named `PAT_TOKEN`:
 
 1. GitHub → Settings → Developer settings → **Fine-grained tokens** → Generate new token
 2. Repository access: select `Sachin23991/news-dataset-pipeline` and `Sachin23991/dreamflow-rag-updater`
@@ -15,7 +15,7 @@ Both workflows can schedule their own next run ~5 minutes later using a **fine-g
 5. In **each** repo: Settings → Secrets and variables → Actions → New repository secret → name `PAT_TOKEN`, value = the token
 6. Open Actions → select the workflow → **Run workflow** once to start the chain
 
-How it works: each run does its work, then waits until 5 minutes have elapsed since the run started, and calls the GitHub API to dispatch the next run of the same workflow. The run completes normally (total ~5 minutes, most of it sleeping), and the next run starts immediately. If `PAT_TOKEN` is not set, the workflow logs a warning and falls back to the `*/5` cron (which GitHub throttles).
+How it works: each run does its work, then waits until 5 minutes have elapsed since the run started, and calls the GitHub API to dispatch the next run of the same workflow. The run completes normally (total ~15 minutes, most of it sleeping), and the next run starts immediately. If `PAT_TOKEN` is not set, the workflow logs a warning and falls back to the `*/5` cron (which GitHub throttles).
 
 > Note: the default `GITHUB_TOKEN` cannot be used for this — GitHub deliberately ignores events created by `GITHUB_TOKEN` to prevent recursive workflow runs. That is why a PAT is needed.
 
@@ -68,10 +68,10 @@ main = "worker.js"
 compatibility_date = "2027-01-01"
 
 [triggers]
-crons = ["*/5 * * * *"]
+crons = ["*/15 * * * *"]
 ```
 
-Deploy, and every 5 minutes it dispatches both workflows. (You can also split into two Workers if you only want the news one.)
+Deploy, and every 15 minutes it dispatches both workflows. (You can also split into two Workers if you only want the news one.)
 
 ---
 
@@ -79,7 +79,7 @@ Deploy, and every 5 minutes it dispatches both workflows. (You can also split in
 
 1. Sign up at [cron-job.org](https://cron-job.org) → Create cronjob
 2. **URL**: `https://api.github.com/repos/Sachin23991/news-dataset-pipeline/actions/workflows/news-scraper.yml/dispatches`
-3. **Schedule**: every 5 minutes
+3. **Schedule**: every 15 minutes
 4. **Advanced → Headers** (add all three):
    - `Authorization: Bearer github_pat_...`
    - `Accept: application/vnd.github+json`
@@ -95,6 +95,6 @@ cron-job.org shows the HTTP status of each trigger — `204` means the workflow 
 
 ## Verify
 
-- GitHub repo → **Actions**: you should see a new run every ~5 minutes, each completing in about a minute.
+- GitHub repo → **Actions**: you should see a new run every ~15 minutes, each completing in about a minute.
 - If the trigger returns `403`, the PAT is missing **Actions: Read and write**.
 - If it returns `404`, check the repo/workflow filename and that the PAT has access to that repo.

@@ -80,11 +80,11 @@ CLI flags:
 | `--category tech` | Process a single category (repeatable) |
 | `--limit-feeds N` | Use only the first N feeds per category (testing) |
 
-### GitHub Actions — every 5 minutes
+### GitHub Actions — every 15 minutes
 
 Each workflow run is a single short job (~30–90 seconds) that completes normally. The workflow includes `cron: '*/5 * * * *'`, but GitHub throttles frequent schedules on public repos (observed gaps of several hours).
 
-For **reliable 5-minute runs**, add a fine-grained GitHub PAT (Actions: read/write) as the `PAT_TOKEN` secret — each run then schedules the next run ~5 minutes later (see [`docs/EXTERNAL_CRON.md`](docs/EXTERNAL_CRON.md) for steps and external-trigger alternatives).
+For **reliable 15-minute runs**, add a fine-grained GitHub PAT (Actions: read/write) as the `PAT_TOKEN` secret — each run then schedules the next run ~15 minutes later (see [`docs/EXTERNAL_CRON.md`](docs/EXTERNAL_CRON.md) for steps and external-trigger alternatives).
 
 Required secret: `HF_TOKEN` (Hugging Face write token) in **Settings → Secrets and variables → Actions**.
 
