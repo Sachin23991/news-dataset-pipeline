@@ -82,13 +82,11 @@ CLI flags:
 
 ### GitHub Actions — every 5 minutes
 
-GitHub throttles frequent `schedule` triggers, so the workflow uses a **self-sustaining loop**: each job runs for ~5h45m and executes a scrape every **5 minutes** (sleeping the remaining time between iterations). The workflow's cron is `*/5 * * * *`; the next scheduled run stays queued behind the `news-scraper` concurrency group and starts automatically the moment the current loop ends — giving continuous 5-minute updates without any external service.
+Each workflow run is a single short job (~30–90 seconds) that completes normally. The workflow includes `cron: '*/5 * * * *'`, but GitHub throttles frequent schedules on public repos (observed gaps of several hours).
 
-To start it immediately: **Actions → News Dataset Pipeline (5-min loop) → Run workflow**.
+For **reliable 5-minute runs**, set up the external trigger described in [`docs/EXTERNAL_CRON.md`](docs/EXTERNAL_CRON.md) — a free Cloudflare Worker or cron-job.org job that calls `workflow_dispatch` every 5 minutes with a fine-grained GitHub PAT.
 
 Required secret: `HF_TOKEN` (Hugging Face write token) in **Settings → Secrets and variables → Actions**.
-
-> Optional backup: if you ever want an external trigger, a cron service (e.g. cron-job.org) can POST to `https://api.github.com/repos/Sachin23991/news-dataset-pipeline/actions/workflows/news-scraper.yml/dispatches` with body `{"ref":"main"}` and header `Authorization: Bearer <fine-grained PAT with Actions:write>`.
 
 ## ⚙️ Configuration (environment variables)
 
