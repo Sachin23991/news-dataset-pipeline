@@ -14,21 +14,21 @@
       "upload_failed": []
     },
     "entertainment": {
-      "candidates": 544,
-      "deferred_to_next_run": 444,
-      "feeds_failed": 0,
-      "feeds_ok": 71,
+      "candidates": 463,
+      "deferred_to_next_run": 363,
+      "feeds_failed": 2,
+      "feeds_ok": 69,
       "feeds_skipped_disabled": 0,
       "feeds_total": 71,
-      "saved": 92,
+      "saved": 89,
       "shards": [
         "entertainment.jsonl"
       ],
       "upload_failed": []
     },
     "finance": {
-      "candidates": 469,
-      "deferred_to_next_run": 369,
+      "candidates": 398,
+      "deferred_to_next_run": 298,
       "feeds_failed": 0,
       "feeds_ok": 52,
       "feeds_skipped_disabled": 3,
@@ -40,34 +40,34 @@
       "upload_failed": []
     },
     "politics": {
-      "candidates": 747,
-      "deferred_to_next_run": 647,
-      "feeds_failed": 0,
-      "feeds_ok": 66,
+      "candidates": 617,
+      "deferred_to_next_run": 517,
+      "feeds_failed": 3,
+      "feeds_ok": 63,
       "feeds_skipped_disabled": 3,
       "feeds_total": 69,
-      "saved": 93,
+      "saved": 90,
       "shards": [
         "politics.jsonl"
       ],
       "upload_failed": []
     },
     "tech": {
-      "candidates": 248,
-      "deferred_to_next_run": 148,
-      "feeds_failed": 0,
-      "feeds_ok": 50,
+      "candidates": 142,
+      "deferred_to_next_run": 42,
+      "feeds_failed": 4,
+      "feeds_ok": 46,
       "feeds_skipped_disabled": 0,
       "feeds_total": 50,
-      "saved": 95,
+      "saved": 90,
       "shards": [
         "tech.jsonl"
       ],
       "upload_failed": []
     }
   },
-  "duration_seconds": 103.4,
-  "finished_at": "2027-01-02T15:00:40+00:00",
-  "seen_urls_total": 95052,
-  "started_at": "2027-01-02T14:58:57+00:00"
+  "duration_seconds": 149.6,
+  "finished_at": "2027-01-02T15:16:58+00:00",
+  "seen_urls_total": 95398,
+  "started_at": "2027-01-02T15:14:29+00:00"
 }
