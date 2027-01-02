@@ -84,7 +84,7 @@ CLI flags:
 
 Each workflow run is a single short job (~30–90 seconds) that completes normally. The workflow includes `cron: '*/5 * * * *'`, but GitHub throttles frequent schedules on public repos (observed gaps of several hours).
 
-For **reliable 5-minute runs**, set up the external trigger described in [`docs/EXTERNAL_CRON.md`](docs/EXTERNAL_CRON.md) — a free Cloudflare Worker or cron-job.org job that calls `workflow_dispatch` every 5 minutes with a fine-grained GitHub PAT.
+For **reliable 5-minute runs**, add a fine-grained GitHub PAT (Actions: read/write) as the `PAT_TOKEN` secret — each run then schedules the next run ~5 minutes later (see [`docs/EXTERNAL_CRON.md`](docs/EXTERNAL_CRON.md) for steps and external-trigger alternatives).
 
 Required secret: `HF_TOKEN` (Hugging Face write token) in **Settings → Secrets and variables → Actions**.
 

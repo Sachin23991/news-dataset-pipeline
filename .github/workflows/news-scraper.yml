@@ -27,8 +27,13 @@ jobs:
   scrape-and-upload:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
 
     steps:
+      - name: Record start time
+        run: echo "RUN_START=$(date +%s)" >> "$GITHUB_ENV"
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -73,3 +78,24 @@ jobs:
             git rebase --abort || true
           fi
           git push
+
+      - name: Schedule next run (~5 min)
+        if: ${{ always() && env.PAT_TOKEN != '' }}
+        run: |
+          ELAPSED=$(( $(date +%s) - RUN_START ))
+          SLEEP_FOR=$((300 - ELAPSED))
+          if [ "$SLEEP_FOR" -gt 0 ]; then
+            echo "Waiting ${SLEEP_FOR}s to keep the 5-minute cadence..."
+            sleep "$SLEEP_FOR"
+          fi
+          HTTP_CODE=$(curl -sS -o /tmp/dispatch.out -w "%{http_code}" -X POST             -H "Authorization: Bearer $PAT_TOKEN"             -H "Accept: application/vnd.github+json"             -H "Content-Type: application/json"             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/news-scraper.yml/dispatches"             -d '{"ref":"main"}')
+          echo "Dispatch HTTP $HTTP_CODE"
+          cat /tmp/dispatch.out || true
+          if [ "$HTTP_CODE" != "204" ]; then
+            echo "::warning::Could not schedule next run (HTTP $HTTP_CODE). Check PAT_TOKEN has Actions: read and write."
+          fi
+
+      - name: PAT_TOKEN not configured
+        if: env.PAT_TOKEN == ''
+        run: |
+          echo "::warning::PAT_TOKEN secret is not set. Automatic 5-minute chaining is disabled; add a fine-grained PAT with Actions: read and write as PAT_TOKEN. See docs/EXTERNAL_CRON.md."
