@@ -4,266 +4,266 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "http://rss.cnn.com/rss/cnn_topstories.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "http://rss.cnn.com/rss/cnn_world.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://9to5google.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://9to5mac.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://abcnews.go.com/abcnews/businessheadlines": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://arstechnica.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://awardswatch.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:05:47+00:00",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://bloody-disgusting.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://clarkesworldmagazine.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://cointelegraph.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://collider.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://consequence.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://css-tricks.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:03:16+00:00",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://deadline.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://decrypt.co/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://dev.to/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.a.dj.com/rss/RSSMarketsMain.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.bbci.co.uk/news/business/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.bbci.co.uk/news/education/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://feeds.bbci.co.uk/news/politics/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://feeds.bbci.co.uk/news/technology/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://feeds.bloomberg.com/markets/news.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.content.dowjones.io/public/rss/mw_marketpulse": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.content.dowjones.io/public/rss/mw_topstories": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://feeds.feedburner.com/ndtvnews-top-stories": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://feeds.feedburner.com/ndtvnews-world-news": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://globalnews.ca/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://hackernoon.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://hechingerreport.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://indianexpress.com/section/india/feed/": {
     "disabled_until": "2027-01-02T20:30:26+00:00",
@@ -284,679 +284,679 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://lifehacker.com/feed/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://medium.com/feed/tag/education": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://moxie.foxnews.com/google-publisher/politics.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://moxie.foxnews.com/google-publisher/world.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://myanimelist.net/rss/news.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://news.harvard.edu/gazette/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://news.mit.edu/rss/topic/education": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://pagesix.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://phys.org/rss-feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://pitchfork.com/rss/news/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://prospect.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://reactormag.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://rss.dw.com/rdf/rss-en-all": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://rss.dw.com/rdf/rss-en-world": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Education.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://seekingalpha.com/market_currents.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://syncedreview.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://techcrunch.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://thehackernews.com/feeds/posts/default": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://thehill.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://tvseriesfinale.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://variety.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.abc.net.au/news/feed/51120/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.advocate.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.alternet.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.androidauthority.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.autostraddle.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.avclub.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.awardsdaily.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:05:47+00:00",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.axios.com/feeds/feed.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.bankingdive.com/feeds/news/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.benzinga.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.billboard.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.bleepingcomputer.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.boredpanda.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.breitbart.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:06:32+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.business-standard.com/rss/markets-106.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:04:02+00:00",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.businessinsider.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.calculatedriskblog.com/feeds/posts/default": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.cbc.ca/webfeed/rss/rss-politics": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.cbr.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.cbsnews.com/latest/rss/moneywatch": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.clickhole.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.cnbc.com/id/100003114/device/rss/rss.html": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.cnbc.com/id/10000664/device/rss/rss.html": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.cnbc.com/id/10001147/device/rss/rss.html": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.cnet.com/rss/news/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.comicsbeat.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.comingsoon.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.commondreams.org/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.computerworld.com/index.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.crisisgroup.org/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.dailywire.com/feeds/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.darkreading.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.datamation.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.dawn.com/feeds/home": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:06:32+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.democracynow.org/democracynow.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.denofgeek.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.destructoid.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.devclass.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:03:16+00:00",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.digitaltrends.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.ecampusnews.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.economist.com/business/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.economist.com/finance-and-economics/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.edsurge.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.edtechmagazine.com/k12/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.educationdive.com/feeds/news/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.educationworld.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.edweek.org/ew/index.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.emptywheel.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.engadget.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.eschoolnews.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.euractiv.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.eurogamer.net/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.euronews.com/rss?level=theme&name=news": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:16:53+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.fangoria.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.fastcompany.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.financemagnates.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.firstshowing.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.fool.com/feeds/index.aspx": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.forbes.com/business/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.forexlive.com/feed/news": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.france24.com/en/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:06:32+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.freecodecamp.org/news/rss/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.ft.com/rss/home": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.fxstreet.com/rss/news": {
     "disabled_until": "2027-01-02T20:04:02+00:00",
@@ -970,329 +970,329 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.gamespot.com/feeds/mashup/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.geekwire.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.gematsu.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:05:47+00:00",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.ghacks.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.giantbomb.com/feeds/news/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.gizmodo.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.goldderby.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.groovypost.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.gsmarena.com/rss-news-reviews.php3": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.hollywoodreporter.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.howtogeek.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.huffpost.com/section/politics/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.huffpost.com/section/world-news/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T13:59:59+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.ibtimes.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.inc.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.indiewire.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.infoq.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.insidehighered.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.investing.com/rss/market_overview.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.investing.com/rss/news.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.investing.com/rss/news_14.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.investing.com/rss/news_25.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.investing.com/rss/news_285.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.ipsnews.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:06:32+00:00",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.jacobin.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.japantimes.co.jp/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.joblo.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.jpost.com/rss/rssfeedsfrontpage.aspx": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.justjared.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.justsecurity.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.latimes.com/entertainment-arts/rss2.0.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.laughingsquid.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.livemint.com/rss/markets": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.livemint.com/rss/politics": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.livescience.com/feeds/all": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.macrumors.com/macrumors.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.makeuseof.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.marktechpost.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.mensjournal.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.middleeasteye.net/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.moneycontrol.com/rss/latestnews.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:09:00+00:00",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.moneyunder30.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.motherjones.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.nakedcapitalism.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.nasdaq.com/feed/rssoutbound?category=Economy": {
     "disabled_until": "2027-01-02T20:04:02+00:00",
@@ -1313,28 +1313,28 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.nationalreview.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.nature.com/nature.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.nature.com/ncomms.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.newsweek.com/rss": {
     "disabled_until": "2027-01-02T20:06:32+00:00",
@@ -1348,126 +1348,126 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.nme.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.nsf.gov/rss/rss_www_news.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.nsf.gov/rss/rss_www_research_news.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.pastemagazine.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.pbs.org/newshour/feeds/rss/economy": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.pbs.org/newshour/feeds/rss/politics": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.pcgamer.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.pcgamesn.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.pcworld.com/index.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.pewresearch.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.phoronix.com/rss.php": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.playstationlifestyle.net/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.polygon.com/rss/index.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.psychologicalscience.org/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.quantamagazine.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.queerty.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.rawstory.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.reuters.com/finance/rss": {
     "failures": 3,
@@ -1484,496 +1484,496 @@
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.rockpapershotgun.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.rollcall.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.rollingstone.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.salon.com/category/business/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.salon.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.sbs.com.au/news/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.scaler.com/blog/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.science.org/rss/news_current.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.sciencealert.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.sciencedaily.com/rss/computers_math.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.sciencedaily.com/rss/education_learning.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.sciencedaily.com/rss/mind_brain/educational_psychology.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.sciencedaily.com/rss/top/science.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.scmp.com/rss/91/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.screenrant.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.securityweek.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.semafor.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.siliconera.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.simplypsychology.org/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:04:57+00:00",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.slashfilm.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.smashingmagazine.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.smh.com.au/rss/feed.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.spin.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.stereogum.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.straitstimes.com/news/world/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.strangehorizons.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.studyinternational.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.superherohype.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.teachthought.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.techmeme.com/feed.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.technologyreview.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.techradar.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.techrepublic.com/rssfeeds/articles/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.the74million.org/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.theage.com.au/rss/feed.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.theamericanconservative.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.theatlantic.com/feed/all/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.theblock.co/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.thecollegefix.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.thegamer.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.thehindu.com/news/international/feeder/default.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.thehindu.com/news/national/feeder/default.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.thehindubusinessline.com/markets/feeder/default.rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.themarysue.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.themoscowtimes.com/rss/news": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.thenation.com/feed/?post_type=article": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.theonion.com/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.theregister.com/headlines.atom": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T13:48:55+00:00",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.theregister.com/security/headlines.atom": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T13:48:55+00:00",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.theregister.com/software/headlines.atom": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:03:16+00:00",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.theverge.com/rss/entertainment/index.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.theverge.com/rss/index.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.thewrap.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.tmz.com/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.tomshardware.com/feeds/all": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.tvline.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.udacity.com/blog/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:23+00:00"
+    "last_success": "2027-01-02T14:44:39+00:00"
   },
   "https://www.unite.ai/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.usmagazine.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.valuewalk.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.vg247.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.videogameschronicle.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "2027-01-02T14:05:47+00:00",
-    "last_success": "2027-01-02T14:30:03+00:00"
+    "last_success": "2027-01-02T14:44:50+00:00"
   },
   "https://www.visualcapitalist.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:29:07+00:00"
+    "last_success": "2027-01-02T14:44:17+00:00"
   },
   "https://www.vox.com/rss/index.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.windowscentral.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.wired.com/feed/rss": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.wonkette.com/feed": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:30:26+00:00"
+    "last_success": "2027-01-02T14:45:45+00:00"
   },
   "https://www.xda-developers.com/feed/": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   },
   "https://www.zdnet.com/news/rss.xml": {
     "disabled_until": "",
     "failures": 0,
     "last_error": "",
     "last_failure": "",
-    "last_success": "2027-01-02T14:28:48+00:00"
+    "last_success": "2027-01-02T14:43:53+00:00"
   }
 }
