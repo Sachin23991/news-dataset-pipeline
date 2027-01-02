@@ -1,37 +1,37 @@
 {
   "categories": {
     "education": {
-      "candidates": 9,
+      "candidates": 11,
       "deferred_to_next_run": 0,
       "feeds_failed": 0,
       "feeds_ok": 36,
       "feeds_skipped_disabled": 0,
       "feeds_total": 36,
-      "saved": 2,
+      "saved": 3,
       "shards": [
         "education.jsonl"
       ],
       "upload_failed": []
     },
     "entertainment": {
-      "candidates": 69,
+      "candidates": 54,
       "deferred_to_next_run": 0,
-      "feeds_failed": 4,
-      "feeds_ok": 67,
+      "feeds_failed": 0,
+      "feeds_ok": 71,
       "feeds_skipped_disabled": 0,
       "feeds_total": 71,
-      "saved": 24,
+      "saved": 9,
       "shards": [
         "entertainment.jsonl"
       ],
       "upload_failed": []
     },
     "finance": {
-      "candidates": 153,
-      "deferred_to_next_run": 53,
-      "feeds_failed": 2,
-      "feeds_ok": 50,
-      "feeds_skipped_disabled": 3,
+      "candidates": 152,
+      "deferred_to_next_run": 52,
+      "feeds_failed": 0,
+      "feeds_ok": 51,
+      "feeds_skipped_disabled": 4,
       "feeds_total": 55,
       "saved": 3,
       "shards": [
@@ -40,13 +40,13 @@
       "upload_failed": []
     },
     "politics": {
-      "candidates": 94,
-      "deferred_to_next_run": 0,
-      "feeds_failed": 2,
-      "feeds_ok": 64,
+      "candidates": 102,
+      "deferred_to_next_run": 2,
+      "feeds_failed": 1,
+      "feeds_ok": 65,
       "feeds_skipped_disabled": 3,
       "feeds_total": 69,
-      "saved": 17,
+      "saved": 27,
       "shards": [
         "politics.jsonl"
       ],
@@ -55,8 +55,8 @@
     "tech": {
       "candidates": 41,
       "deferred_to_next_run": 0,
-      "feeds_failed": 5,
-      "feeds_ok": 45,
+      "feeds_failed": 0,
+      "feeds_ok": 50,
       "feeds_skipped_disabled": 0,
       "feeds_total": 50,
       "saved": 16,
@@ -66,8 +66,8 @@
       "upload_failed": []
     }
   },
-  "duration_seconds": 158.2,
-  "finished_at": "2027-01-02T19:04:31+00:00",
-  "seen_urls_total": 97313,
-  "started_at": "2027-01-02T19:01:53+00:00"
+  "duration_seconds": 102.2,
+  "finished_at": "2027-01-02T19:18:41+00:00",
+  "seen_urls_total": 97371,
+  "started_at": "2027-01-02T19:16:59+00:00"
 }
