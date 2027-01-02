@@ -80,11 +80,15 @@ CLI flags:
 | `--category tech` | Process a single category (repeatable) |
 | `--limit-feeds N` | Use only the first N feeds per category (testing) |
 
-### GitHub Actions
+### GitHub Actions — every 5 minutes
 
-The workflow runs on a `*/15 * * * *` schedule (plus manual `workflow_dispatch`). **Note:** GitHub heavily throttles scheduled workflows on free/public repos — observed runs were roughly every 6–8 hours. Each run is designed to harvest everything new since the previous run, so throttling only affects freshness, not total capacity. For tighter scheduling, trigger `workflow_dispatch` from an external cron service (e.g. cron-job.org) using a fine-grained GitHub token.
+GitHub throttles frequent `schedule` triggers, so the workflow uses a **self-sustaining loop**: each job runs for ~5h45m and executes a scrape every **5 minutes** (sleeping the remaining time between iterations). The workflow's cron is `*/5 * * * *`; the next scheduled run stays queued behind the `news-scraper` concurrency group and starts automatically the moment the current loop ends — giving continuous 5-minute updates without any external service.
+
+To start it immediately: **Actions → News Dataset Pipeline (5-min loop) → Run workflow**.
 
 Required secret: `HF_TOKEN` (Hugging Face write token) in **Settings → Secrets and variables → Actions**.
+
+> Optional backup: if you ever want an external trigger, a cron service (e.g. cron-job.org) can POST to `https://api.github.com/repos/Sachin23991/news-dataset-pipeline/actions/workflows/news-scraper.yml/dispatches` with body `{"ref":"main"}` and header `Authorization: Bearer <fine-grained PAT with Actions:write>`.
 
 ## ⚙️ Configuration (environment variables)
 

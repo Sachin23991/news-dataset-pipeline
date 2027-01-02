@@ -1,8 +1,8 @@
-name: News Dataset Pipeline
+name: News Dataset Pipeline (5-min loop)
 
 on:
   schedule:
-    - cron: '*/15 * * * *'   # GitHub may throttle scheduled runs; each run is idempotent
+    - cron: '*/5 * * * *'   # Queues the next loop job; the job itself loops every 5 minutes
   workflow_dispatch:
     inputs:
       category:
@@ -15,7 +15,8 @@ on:
         type: boolean
         default: false
 
-# Never let two scraper runs mutate data/state concurrently.
+# Only one loop job runs at a time; the next scheduled run stays queued and
+# starts automatically when the current loop ends (~5h45m later).
 concurrency:
   group: news-scraper
   cancel-in-progress: false
@@ -26,7 +27,7 @@ permissions:
 jobs:
   scrape-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 360   # GitHub max job duration (6h); loop runs 5h45m
 
     steps:
       - name: Checkout repository
@@ -44,28 +45,51 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run news scraper
+      - name: Run scraper loop (every 5 minutes)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          MAX_NEW_PER_CATEGORY: '600'
-        run: |
-          ARGS=""
-          if [ -n "${{ inputs.category }}" ]; then ARGS="$ARGS --category ${{ inputs.category }}"; fi
-          if [ "${{ inputs.no_extract }}" = "true" ]; then ARGS="$ARGS --no-extract"; fi
-          python scripts/scraper.py $ARGS
-
-      - name: Commit updated data and state
+          MAX_NEW_PER_CATEGORY: '120'
+          EXTRACT_WORKERS: '24'
         run: |
           git config --global user.name "Sachin23991"
           git config --global user.email "sachinraosahab7@gmail.com"
 
-          git add data/ state/
+          MAX_RUNTIME=20700   # 5h45m, leaves margin under the 6h job limit
+          LOOP_START=$(date +%s)
 
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-            exit 0
-          fi
+          while true; do
+            ITER_START=$(date +%s)
 
-          git commit -m "Auto-update: news data $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase origin main || true
-          git push
+            ARGS=""
+            if [ -n "${{ inputs.category }}" ]; then ARGS="$ARGS --category ${{ inputs.category }}"; fi
+            if [ "${{ inputs.no_extract }}" = "true" ]; then ARGS="$ARGS --no-extract"; fi
+
+            echo "::group::Scrape iteration $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+            python scripts/scraper.py $ARGS || echo "scraper iteration failed; continuing"
+            echo "::endgroup::"
+
+            git add data/ state/ || true
+            if ! git diff --cached --quiet; then
+              git commit -m "Auto-update: news data $(date -u +'%Y-%m-%d %H:%M UTC')" || true
+              if ! git pull --rebase origin main; then
+                git rebase --abort || true
+              fi
+              git push || echo "push failed; will retry next iteration"
+            else
+              echo "No changes this iteration."
+            fi
+
+            NOW=$(date +%s)
+            REMAINING=$((MAX_RUNTIME - (NOW - LOOP_START)))
+            if [ "$REMAINING" -le 60 ]; then
+              echo "Loop time budget reached; exiting cleanly."
+              break
+            fi
+
+            ITER_ELAPSED=$((NOW - ITER_START))
+            SLEEP_FOR=$((300 - ITER_ELAPSED))
+            if [ "$SLEEP_FOR" -lt 30 ]; then SLEEP_FOR=30; fi
+            if [ "$SLEEP_FOR" -gt "$REMAINING" ]; then SLEEP_FOR="$REMAINING"; fi
+            echo "Sleeping ${SLEEP_FOR}s (next run in ~5 min; loop remaining ${REMAINING}s)"
+            sleep "$SLEEP_FOR"
+          done
