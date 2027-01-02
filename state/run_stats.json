@@ -1,10 +1,10 @@
 {
   "categories": {
     "education": {
-      "candidates": 414,
-      "deferred_to_next_run": 314,
-      "feeds_failed": 0,
-      "feeds_ok": 36,
+      "candidates": 311,
+      "deferred_to_next_run": 211,
+      "feeds_failed": 1,
+      "feeds_ok": 35,
       "feeds_skipped_disabled": 0,
       "feeds_total": 36,
       "saved": 99,
@@ -14,60 +14,60 @@
       "upload_failed": []
     },
     "entertainment": {
-      "candidates": 1096,
-      "deferred_to_next_run": 996,
-      "feeds_failed": 0,
-      "feeds_ok": 71,
+      "candidates": 956,
+      "deferred_to_next_run": 856,
+      "feeds_failed": 4,
+      "feeds_ok": 67,
       "feeds_skipped_disabled": 0,
       "feeds_total": 71,
-      "saved": 95,
+      "saved": 94,
       "shards": [
         "entertainment.jsonl"
       ],
       "upload_failed": []
     },
     "finance": {
-      "candidates": 920,
-      "deferred_to_next_run": 820,
-      "feeds_failed": 3,
-      "feeds_ok": 52,
+      "candidates": 818,
+      "deferred_to_next_run": 718,
+      "feeds_failed": 4,
+      "feeds_ok": 51,
       "feeds_skipped_disabled": 0,
       "feeds_total": 55,
-      "saved": 82,
+      "saved": 77,
       "shards": [
         "finance.jsonl"
       ],
       "upload_failed": []
     },
     "politics": {
-      "candidates": 1283,
-      "deferred_to_next_run": 1183,
-      "feeds_failed": 4,
-      "feeds_ok": 65,
+      "candidates": 1158,
+      "deferred_to_next_run": 1058,
+      "feeds_failed": 5,
+      "feeds_ok": 64,
       "feeds_skipped_disabled": 0,
       "feeds_total": 69,
-      "saved": 95,
+      "saved": 94,
       "shards": [
         "politics.jsonl"
       ],
       "upload_failed": []
     },
     "tech": {
-      "candidates": 809,
-      "deferred_to_next_run": 709,
-      "feeds_failed": 0,
-      "feeds_ok": 50,
+      "candidates": 659,
+      "deferred_to_next_run": 559,
+      "feeds_failed": 3,
+      "feeds_ok": 47,
       "feeds_skipped_disabled": 0,
       "feeds_total": 50,
-      "saved": 97,
+      "saved": 95,
       "shards": [
         "tech.jsonl"
       ],
       "upload_failed": []
     }
   },
-  "duration_seconds": 163.9,
-  "finished_at": "2027-01-02T14:00:27+00:00",
-  "seen_urls_total": 92574,
-  "started_at": "2027-01-02T13:57:43+00:00"
+  "duration_seconds": 212.4,
+  "finished_at": "2027-01-02T14:06:48+00:00",
+  "seen_urls_total": 93033,
+  "started_at": "2027-01-02T14:03:16+00:00"
 }
