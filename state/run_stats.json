@@ -1,73 +1,73 @@
 {
   "categories": {
     "education": {
-      "candidates": 12,
+      "candidates": 16,
       "deferred_to_next_run": 0,
       "feeds_failed": 0,
       "feeds_ok": 36,
       "feeds_skipped_disabled": 0,
       "feeds_total": 36,
-      "saved": 5,
+      "saved": 11,
       "shards": [
         "education.jsonl"
       ],
       "upload_failed": []
     },
     "entertainment": {
-      "candidates": 463,
-      "deferred_to_next_run": 363,
-      "feeds_failed": 2,
-      "feeds_ok": 69,
+      "candidates": 382,
+      "deferred_to_next_run": 282,
+      "feeds_failed": 0,
+      "feeds_ok": 71,
       "feeds_skipped_disabled": 0,
       "feeds_total": 71,
-      "saved": 89,
+      "saved": 87,
       "shards": [
         "entertainment.jsonl"
       ],
       "upload_failed": []
     },
     "finance": {
-      "candidates": 398,
-      "deferred_to_next_run": 298,
+      "candidates": 326,
+      "deferred_to_next_run": 226,
       "feeds_failed": 0,
       "feeds_ok": 52,
       "feeds_skipped_disabled": 3,
       "feeds_total": 55,
-      "saved": 72,
+      "saved": 74,
       "shards": [
         "finance.jsonl"
       ],
       "upload_failed": []
     },
     "politics": {
-      "candidates": 617,
-      "deferred_to_next_run": 517,
-      "feeds_failed": 3,
-      "feeds_ok": 63,
+      "candidates": 568,
+      "deferred_to_next_run": 468,
+      "feeds_failed": 0,
+      "feeds_ok": 66,
       "feeds_skipped_disabled": 3,
       "feeds_total": 69,
-      "saved": 90,
+      "saved": 91,
       "shards": [
         "politics.jsonl"
       ],
       "upload_failed": []
     },
     "tech": {
-      "candidates": 142,
-      "deferred_to_next_run": 42,
-      "feeds_failed": 4,
-      "feeds_ok": 46,
+      "candidates": 82,
+      "deferred_to_next_run": 0,
+      "feeds_failed": 0,
+      "feeds_ok": 50,
       "feeds_skipped_disabled": 0,
       "feeds_total": 50,
-      "saved": 90,
+      "saved": 59,
       "shards": [
         "tech.jsonl"
       ],
       "upload_failed": []
     }
   },
-  "duration_seconds": 149.6,
-  "finished_at": "2027-01-02T15:16:58+00:00",
-  "seen_urls_total": 95398,
-  "started_at": "2027-01-02T15:14:29+00:00"
+  "duration_seconds": 134.1,
+  "finished_at": "2027-01-02T15:31:46+00:00",
+  "seen_urls_total": 95720,
+  "started_at": "2027-01-02T15:29:32+00:00"
 }
